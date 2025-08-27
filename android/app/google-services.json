@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "218170241944",
+    "project_id": "rdp-todo-list-d1e42",
+    "storage_bucket": "rdp-todo-list-d1e42.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218170241944:android:ac017498a9700975d571ed",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA97djYRNoCGeuSDzMm8iSORmllv2dmJns"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
